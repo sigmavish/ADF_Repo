@@ -1,0 +1,16 @@
+{
+	"name": "DecemberSQLADF",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "923acf11-04ac-41e7-98ad-b05467906a57",
+		"tenantId": "aa3caa19-8acc-464c-98e8-77f9b1c3a850"
+	}
+}
